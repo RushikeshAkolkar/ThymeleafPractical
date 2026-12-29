@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+	<meta charset="UTF-8" />
+	<title>Document</title>
+</head>
+<body>
+	<h1>about learn code with durgesh </h1>
+	<h2>we are learning Spring boot</h2>
+	<h1 th:text="${# strings.toUpperCase(name)}"></h1>
+	<h1 th:text="${date}"></h1>
+	<h3>Name of the Owner is <span th:text="${name}"/></h3>
+	
+	<h3>Date is <span th:text="${date}"/></h3>
+	<div th:with="a=5,b=67, n=${name}">
+	
+	<h1>value of a is <span th:text=${a}></span></h1>
+	
+	<h2 th:text="'The Sum of '+${a}+'And'+${b}+'is'+${a+b}"></h2>
+	</div>
+</body>
+</html>
