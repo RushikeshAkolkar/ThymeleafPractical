@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<h1>Going to Traverse elements in collections</h1>
+<h1 th:text="${names}"></h1>
+<ul>
+<!-- status variable use to declare for indexing-->
+<li th:each="n,status:${names}">
+<span th:text="${status.index}+'   '+${n}"></span>
+</li>
+</ul>
+
+</body>
+</html>
